@@ -12,3 +12,5 @@
 2026-11-26: R05 AI infrastructure documentation audit saved. Shopify plugin available but not connected; Collective UK eligible in principle, account/supplier unverified. ChatGPT selling requires US customers; do not rely on it for GB-only launch. No workflows tested or activated. Next R06 customer acquisition; previous validation gaps remain open.
 
 2026-11-26: R06 customer acquisition research saved. Owner reports Shopify connected; tools not exposed in session, store not verified. Organic and free listings first proposed, TikTok Shop fulfilment and fees outstanding; no paid ads or campaigns approved. Next R07 storefront design, then close prior evidence gates.
+
+2026-11-26: R07 storefront design and motion standards saved; owner requires non-generic design and varied animation styles. Initial seven research reports documented; validation gates unresolved. Next: evidence closure and product selection, not launch. No theme or brand approved, store access not verified.
