@@ -8,3 +8,5 @@
 2026-11-26: R03 initial consumer psychology and conversion playbook saved. No measured conversion uplift. Next R04 product discovery and UK demand/supplier verification; R02 delivered price/review gaps remain. No spending or Shopify changes.
 
 2026-11-26: R04 preliminary product and supplier audit saved; public prices and returns risk recorded, no live checkout quote, comparable UK search volume or samples. POD hybrid proposed, not approved. R05 AI infrastructure next; demand and fulfilment gates remain open.
+
+2026-11-26: R05 AI infrastructure documentation audit saved. Shopify plugin available but not connected; Collective UK eligible in principle, account/supplier unverified. ChatGPT selling requires US customers; do not rely on it for GB-only launch. No workflows tested or activated. Next R06 customer acquisition; previous validation gaps remain open.
