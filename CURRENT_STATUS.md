@@ -10,3 +10,5 @@
 2026-11-26: R04 preliminary product and supplier audit saved; public prices and returns risk recorded, no live checkout quote, comparable UK search volume or samples. POD hybrid proposed, not approved. R05 AI infrastructure next; demand and fulfilment gates remain open.
 
 2026-11-26: R05 AI infrastructure documentation audit saved. Shopify plugin available but not connected; Collective UK eligible in principle, account/supplier unverified. ChatGPT selling requires US customers; do not rely on it for GB-only launch. No workflows tested or activated. Next R06 customer acquisition; previous validation gaps remain open.
+
+2026-11-26: R06 customer acquisition research saved. Owner reports Shopify connected; tools not exposed in session, store not verified. Organic and free listings first proposed, TikTok Shop fulfilment and fees outstanding; no paid ads or campaigns approved. Next R07 storefront design, then close prior evidence gates.
