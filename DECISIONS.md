@@ -8,3 +8,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-11-26 owner clarification: problem discovery must extend beyond home to work, travel and any relevant everyday scenario. Products must be genuinely worth buying; no generic AliExpress-style catalogue or filler. Broad research, selective assortment. See research/V01B_CURATED_PRODUCT_STRATEGY.md. Final categories/products not chosen.
 
 2026-11-26 owner directive: audit public AI dropshipping overlap and avoid convergent generic product ideas. Existing shortlist remains unapproved; require evidence of meaningful differentiation against actual alternatives. See research/V03B_AI_CONVERGENCE_AUDIT.md.
+
+2026-11-26 owner clarification: rigorous originality audit down to material product and offer details; no unsupported assumptions. Mandatory research/ORIGINALITY_EVIDENCE_GATE.md. Private AI-user data inaccessible; no guarantee of uniqueness or sales. Existing candidates on hold.
