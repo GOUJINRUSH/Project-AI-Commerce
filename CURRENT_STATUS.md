@@ -30,3 +30,5 @@
 2026-11-26: V03C brand-level convergence audit saved. Existing retailers and published AI prompts overlap with broad concept; HOLD until concrete measurable differentiation. Next first-party problem discovery and exact offer comparisons. No spending or store changes.
 
 2026-11-26: V04A external news-first market reset recorded, distinct from supplier validation. Creative hobbies and handheld gaming ecosystem explored as main-shop leads, repair as conditional special collection lead; commodity versions rejected/held. Historical and marketplace evidence partial; no verified unique offer, supplier costs or approval. No store changes/spend.
+
+2026-11-26: owner confirmed mandatory external research standard. V04A is preliminary: industry/manufacturer sales reports available, but candidate-level actual purchases, comprehensive newsletter coverage, live AliExpress prices, supplier margins and samples remain unresolved. Next: broaden recent external evidence and historical/transaction comparisons before selecting offers.
