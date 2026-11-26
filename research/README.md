@@ -1,0 +1,2 @@
+# Research index
+Record dated sources, geography, findings, confidence, limitations and implications. Workstreams: markets, competitors, psychology, suppliers, storefront conversion, organic marketing, AI automation, finance and UK legal compliance. Compare gaming/desk, home organisation and pet accessories as initial hypotheses, not approved niches. Verify Shopify pricing and supplier costs before purchase.
