@@ -1,0 +1,2 @@
+# Project AI Commerce
+UK Shopify business research and execution knowledge base. Brand-first, AI-assisted dropshipping; no generic catalogue. Read BUSINESS_VISION.md, DECISIONS.md, CURRENT_STATUS.md and ROADMAP.md before proposing changes. Store dated evidence and links in research/, test hypotheses in experiments/. Owner approves spending, product selection and launch. Never store customer personal information, credentials or payment data. Research is not proof of profitability.
