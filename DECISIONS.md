@@ -14,3 +14,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-11-26: Owner wants the reaction 'wait, why didn't I think of that?' as experience target, not a claim of originality. V03C found direct public brand-positioning overlap; broad clever-solutions store alone insufficient. No approved niche/offer. See research/V03C_BRAND_CONVERGENCE.md.
 
 2026-11-26 owner clarified two-section architecture: main niche/purpose-driven store with attractive original website, separate curated everyday problem-solving/comfort section. Research recent external news and websites first, compare previous years and Amazon/eBay/AliExpress before proposals. No niche chosen.
+
+2026-11-26 owner confirmed strict external research standard: recent multiple independent websites/newsletters, historical comparisons, actual purchasing evidence wherever available, independent testing and Amazon/eBay/AliExpress comparisons. Distinguish verified facts from estimates and hypotheses; mark unknowns explicitly. Main niche and curated special collection remain separate. No product approval yet.
