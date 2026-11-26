@@ -1,0 +1,2 @@
+# Business vision
+Build a differentiated UK Shopify brand with a compelling reason to buy beyond price. Use AI for research, creative drafts, operations and analytics, with human verification. Prioritise real product benefits, credible demonstrations, reliable delivery and customer support. Test charm pricing, genuine scarcity, bundles, price anchoring, relevant upsells and clear returns. No fake stock, reviews, discounts or resetting countdowns. Avoid unnecessary paid tools.
