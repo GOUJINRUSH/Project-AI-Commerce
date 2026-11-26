@@ -16,3 +16,5 @@
 2026-11-26: R07 storefront design and motion standards saved; owner requires non-generic design and varied animation styles. Initial seven research reports documented; validation gates unresolved. Next: evidence closure and product selection, not launch. No theme or brand approved, store access not verified.
 
 2026-11-26: V01A everyday problems and comfort exploration recorded with initial UK/England survey evidence. Product demand, pricing, sourcing and validation remain open. Next V01 broader problem discovery and V02 comparable buyer-intent evidence.
+
+2026-11-26: V01B owner cross-scenario and curated assortment requirement saved. Next broader evidence-led discovery across home/work/travel/commuting/leisure; no products approved. Suggested small hero collection is a proposal, not a locked decision.
