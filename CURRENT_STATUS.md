@@ -20,3 +20,5 @@
 2026-11-26: V01B owner cross-scenario and curated assortment requirement saved. Next broader evidence-led discovery across home/work/travel/commuting/leisure; no products approved. Suggested small hero collection is a proposal, not a locked decision.
 
 2026-11-26: V01 cross-scenario problem screening saved. Portable essentials and travel comfort proposed for deeper comparison, mobile workstation secondary; generic compression cubes deprioritized based on Which? tests. No verified commercial winner. Next V02 comparable UK buyer intent and delivered price evidence; supplier/sample/customer gates open.
+
+2026-11-26: V02 partial product demand screening saved. Published UK keyword estimates and airline-policy-driven demand shift documented; no direct Keyword Planner/Trends export, no comparable metrics across all candidates. V02 remains open; V03 competitor complaints audit may proceed in parallel. No product approved or spending.
