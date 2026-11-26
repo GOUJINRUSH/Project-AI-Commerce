@@ -1,2 +1,4 @@
 # Decisions — 2026-11-26
 Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand; sophisticated conversion psychology including charm pricing and urgency; private repository as shared knowledge base. Implementation guardrail: scarcity must reflect real stock or genuine limited offers. Provisional recommendations (not locked): £100 initial cap, Great Britain first, organic content first. Niche, brand, suppliers and products remain unselected. Owner approval before spending or launch.
+
+2026-11-26 owner directive: use real, up-to-date evidence; do not assume demand; track Shopify changes and validate attraction. No outcome guarantee. See research/EVIDENCE_AND_LAUNCH_GATES.md. R01 subjective scores are not selection evidence.
