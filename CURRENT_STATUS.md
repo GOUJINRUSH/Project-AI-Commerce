@@ -14,3 +14,5 @@
 2026-11-26: R06 customer acquisition research saved. Owner reports Shopify connected; tools not exposed in session, store not verified. Organic and free listings first proposed, TikTok Shop fulfilment and fees outstanding; no paid ads or campaigns approved. Next R07 storefront design, then close prior evidence gates.
 
 2026-11-26: R07 storefront design and motion standards saved; owner requires non-generic design and varied animation styles. Initial seven research reports documented; validation gates unresolved. Next: evidence closure and product selection, not launch. No theme or brand approved, store access not verified.
+
+2026-11-26: V01A everyday problems and comfort exploration recorded with initial UK/England survey evidence. Product demand, pricing, sourcing and validation remain open. Next V01 broader problem discovery and V02 comparable buyer-intent evidence.
