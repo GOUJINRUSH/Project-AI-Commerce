@@ -58,3 +58,5 @@
 2026-11-27: owner refined two-section art and merchandising direction: beach/ocean excitement-led main shop, cosmos utility-led special collection including desk and lighting candidates. Shared Liquid Cosmos design system. Next actual dropship SKU research for both sections; no approved SKU, final names, prototype, spend or store changes.
 
 2026-11-27: V07 catalogue V1 saved. LG501, vinyl range and Marvel bookends Beach leads; clamp tray, luggage connector, monitor riser and folding laptop stand Cosmos leads. Puckator dropship service confirmed closed; exclude. All candidates pending exact cost, comparison, quality and demand gates. No purchase/contact/launch.
+
+2026-11-27: V07B broader-appeal screen saved. Paladone lights, rotating displays, vinyl racks and two supplier-listed utility lights screened. No approved flagships; random-colour T60 and electrical products held pending quality/compliance and demand. Direct supplier terms and exact landed costs remain open. No spending or outreach.
