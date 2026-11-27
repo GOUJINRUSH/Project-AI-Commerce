@@ -42,3 +42,5 @@
 2026-11-27: V05 consolidation saved. Proposed V06 research priorities A model-making, B physical music, C botanical reserve; qualitative allocation only, not chosen niche. Special collection separate and unapproved. All product originality, delivered costs, supplier, sample and customer gates remain open. No outreach, spend or store change. See research/V05_RESEARCH_CONSOLIDATION.md.
 
 2026-11-27: V06A supplier feasibility saved. Six specialist leads identified across model-making and vinyl; no confirmed individual-order trade dispatch, actual wholesale quotes or approved offer. Collective eligibility/account unverified. Propose permission-based no-cost enquiries and customer research; remaining V06 evidence gates open. No spend or contact.
+
+2026-11-27: V06B original-design manufacturing feasibility saved. Berkshire Designs, Makr3D and Shop3D advertise on-demand fulfilment; Printhaus indexed claim not directly verified (404). Public 3D-printing business advice overlap documented; no original product validated. Draft supplier enquiry unsent. Proposed manufacturing route, not approved change. No quotes, samples, contacts, spend or installs.
