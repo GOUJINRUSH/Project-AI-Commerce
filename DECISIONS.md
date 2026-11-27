@@ -28,3 +28,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-11-27 owner preference: likes the earlier creative kit selection, vinyl and collecting products. Include all in main-shop investigation; proposed shared purpose creative hobbies and collecting, not final niche selection. Separate special collection and regular dropshipping retained.
 
 2026-11-27 owner direction: main shop is excitement/desire-led (creative hobbies, vinyl, collecting), with beach/ocean atmosphere. Separate WHY DIDN'T I THINK OF THAT? utility/needs section uses space/starfield atmosphere; investigate desk products, lights, comfort and other everyday solutions. Product categories may overlap by use case. Proposed collection names and specific products not approved. Existing research, safety, fulfilment and margin gates unchanged.
+
+2026-11-27: owner cautioned against overly niche products as main flagships. Keep broad appeal within the two-world curated identity; classify flagship, complementary and specialist candidates by evidence and role. Marble run remains low-priority, not approved. Existing competition is not automatic rejection.
