@@ -52,3 +52,5 @@
 2026-11-27: V06C round 1 saved. Robotime official dropship programme and AW direct fulfilment confirmed as advertised services; four actual SKU leads screened, no approved product, trade quote or verified margin. Eye pillow origin inconsistency flagged. No spend/contact/account changes. Continue exact product hunting with both sections separate.
 
 2026-11-27: owner clarified competition is not an automatic rejection. V06C continues with offer-level differentiation, curated regular dropshipping, and reconsideration of previously rejected existing products where better customer value is plausible. No SKU approved, no spend or store changes.
+
+2026-11-27: V06D collector-store direction saved. Owner interest in creative kits, vinyl and collecting recorded; preliminary Even by Odd, Widdop and Display Armour sourcing leads. No approved supplier/SKU or final niche. Next actual product-level research across these collections and separate everyday comfort/innovation track.
