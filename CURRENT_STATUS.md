@@ -80,3 +80,5 @@
 2026-11-28: V12C saved; six new partial audits, cumulative 23/41. Fresh independent hobby lighting review, Nanoleaf promotional price, desk extension specs, cable clips, prism and sheet-lock evidence recorded. No SKU approved or spend/contact/store changes. Next remaining candidates and supplier enquiry drafts.
 
 2026-11-28: V12D saved; six new partial audits, cumulative 29/41. Book nook completed sale, garage cumulative sold snapshots, Flipo Flip historical crowdfunding and item/shop review distinction recorded. Next collector accessories/vinyl care and remaining essentials. No approved SKU, spend, contact or store change.
+
+2026-11-28: V12E saved; cumulative 34/41 partial audits. Specialist workstations/sorting deprioritized, universal rotating/modular displays and vinyl display accessories advanced as hypotheses. Conflicting Gem Flex counts and source access gaps recorded. Next seven remaining essentials. No SKU approved, spend, contact or store changes.
