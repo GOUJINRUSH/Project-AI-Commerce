@@ -62,3 +62,5 @@
 2026-11-27: V07B broader-appeal screen saved. Paladone lights, rotating displays, vinyl racks and two supplier-listed utility lights screened. No approved flagships; random-colour T60 and electrical products held pending quality/compliance and demand. Direct supplier terms and exact landed costs remain open. No spending or outreach.
 
 2026-11-28: V07C saved. Nemesis Now advertises UK direct fulfilment, no MOQ/fee, fixed shipping charge unknown. Stormtrooper bookends, Stitch dish and cable sleeve screened; clamp headphone hook held. No flagship or SKU approved; next exact demand/landed-cost checks on surviving candidates. No contact, spend or store changes.
+
+2026-11-28: V08 shortlist/cost check saved. Current vinyl chart and Even by Odd service limitations, Nemesis Now £2.95 advertised shipping, and Go Dropship conflicting shipping/payment terms recorded. Cable tray narrow price headroom, hold. No verified margins, approved products, outreach or spend.
