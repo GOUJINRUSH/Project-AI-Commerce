@@ -70,3 +70,5 @@
 2026-11-28: V10 Round 5 retro discovery saved with dated music-market evidence and seven product leads (includes V09 overlap). No SKU approval or verified direct fulfilment/margin. Next Round 6, then rank and validate. No spend or store changes.
 
 2026-11-28: V11 Round 6 saved (8 candidates including one hold). Owner endorsed supporting role; rounds 3–5 remain identity benchmarks. Next master product register and evidence-led ranking. Source URLs and supplier economics unresolved. No spend or store changes.
+
+2026-11-28: V12 master register saved: 41 concept groups from 42 entries, seven partially audited, 34 pending fresh audit. No final scores or SKU approvals. Next exact SKU evidence and supplier comparisons. No spending/contact/store changes.
