@@ -74,3 +74,5 @@
 2026-11-28: V12 master register saved: 41 concept groups from 42 entries, seven partially audited, 34 pending fresh audit. No final scores or SKU approvals. Next exact SKU evidence and supplier comparisons. No spending/contact/store changes.
 
 2026-11-28: V12A batch 1 saved; 11/41 concepts partially audited cumulatively. Suck UK direct dropshipping explicitly excluded; ROKR MI09 identified, Auraglow Nami and Heng sourcing leads, KDD competition documented. No approved SKU or verified margin. Next remaining core lighting and retro products. No spend/contact/store changes.
+
+2026-11-28: V12B saved; six new partial audits, cumulative 17/41. Divoom official dropshipping programme found, new-store acceptance/GB terms unknown; RED5 review distribution, Gingko trade shipping, infinity and jukebox prices documented. Next remaining desk/lighting candidates and supplier inquiry preparation. No approved SKU, spend, contact or store change.
