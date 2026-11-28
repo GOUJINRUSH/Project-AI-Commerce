@@ -64,3 +64,5 @@
 2026-11-28: V07C saved. Nemesis Now advertises UK direct fulfilment, no MOQ/fee, fixed shipping charge unknown. Stormtrooper bookends, Stitch dish and cable sleeve screened; clamp headphone hook held. No flagship or SKU approved; next exact demand/landed-cost checks on surviving candidates. No contact, spend or store changes.
 
 2026-11-28: V08 shortlist/cost check saved. Current vinyl chart and Even by Odd service limitations, Nemesis Now £2.95 advertised shipping, and Go Dropship conflicting shipping/payment terms recorded. Cable tray narrow price headroom, hold. No verified margins, approved products, outreach or spend.
+
+2026-11-28: V09 discovery rounds 1–4 saved with 27 candidate concepts and owner feedback. Target prices and priorities provisional; original chat evidence URLs not independently recovered. Next proposed rounds 5 nostalgia/retro tech and 6 unexpected everyday essentials, followed by ranking and exact supplier/evidence gates. No SKU approved, spending or store changes.
