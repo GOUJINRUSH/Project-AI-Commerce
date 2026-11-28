@@ -60,3 +60,5 @@
 2026-11-27: V07 catalogue V1 saved. LG501, vinyl range and Marvel bookends Beach leads; clamp tray, luggage connector, monitor riser and folding laptop stand Cosmos leads. Puckator dropship service confirmed closed; exclude. All candidates pending exact cost, comparison, quality and demand gates. No purchase/contact/launch.
 
 2026-11-27: V07B broader-appeal screen saved. Paladone lights, rotating displays, vinyl racks and two supplier-listed utility lights screened. No approved flagships; random-colour T60 and electrical products held pending quality/compliance and demand. Direct supplier terms and exact landed costs remain open. No spending or outreach.
+
+2026-11-28: V07C saved. Nemesis Now advertises UK direct fulfilment, no MOQ/fee, fixed shipping charge unknown. Stormtrooper bookends, Stitch dish and cable sleeve screened; clamp headphone hook held. No flagship or SKU approved; next exact demand/landed-cost checks on surviving candidates. No contact, spend or store changes.
