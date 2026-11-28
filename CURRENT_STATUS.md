@@ -76,3 +76,5 @@
 2026-11-28: V12A batch 1 saved; 11/41 concepts partially audited cumulatively. Suck UK direct dropshipping explicitly excluded; ROKR MI09 identified, Auraglow Nami and Heng sourcing leads, KDD competition documented. No approved SKU or verified margin. Next remaining core lighting and retro products. No spend/contact/store changes.
 
 2026-11-28: V12B saved; six new partial audits, cumulative 17/41. Divoom official dropshipping programme found, new-store acceptance/GB terms unknown; RED5 review distribution, Gingko trade shipping, infinity and jukebox prices documented. Next remaining desk/lighting candidates and supplier inquiry preparation. No approved SKU, spend, contact or store change.
+
+2026-11-28: V12C saved; six new partial audits, cumulative 23/41. Fresh independent hobby lighting review, Nanoleaf promotional price, desk extension specs, cable clips, prism and sheet-lock evidence recorded. No SKU approved or spend/contact/store changes. Next remaining candidates and supplier enquiry drafts.
