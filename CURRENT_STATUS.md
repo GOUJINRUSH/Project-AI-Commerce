@@ -66,3 +66,5 @@
 2026-11-28: V08 shortlist/cost check saved. Current vinyl chart and Even by Odd service limitations, Nemesis Now £2.95 advertised shipping, and Go Dropship conflicting shipping/payment terms recorded. Cable tray narrow price headroom, hold. No verified margins, approved products, outreach or spend.
 
 2026-11-28: V09 discovery rounds 1–4 saved with 27 candidate concepts and owner feedback. Target prices and priorities provisional; original chat evidence URLs not independently recovered. Next proposed rounds 5 nostalgia/retro tech and 6 unexpected everyday essentials, followed by ranking and exact supplier/evidence gates. No SKU approved, spending or store changes.
+
+2026-11-28: V10 Round 5 retro discovery saved with dated music-market evidence and seven product leads (includes V09 overlap). No SKU approval or verified direct fulfilment/margin. Next Round 6, then rank and validate. No spend or store changes.
