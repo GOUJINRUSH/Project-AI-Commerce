@@ -82,3 +82,5 @@
 2026-11-28: V12D saved; six new partial audits, cumulative 29/41. Book nook completed sale, garage cumulative sold snapshots, Flipo Flip historical crowdfunding and item/shop review distinction recorded. Next collector accessories/vinyl care and remaining essentials. No approved SKU, spend, contact or store change.
 
 2026-11-28: V12E saved; cumulative 34/41 partial audits. Specialist workstations/sorting deprioritized, universal rotating/modular displays and vinyl display accessories advanced as hypotheses. Conflicting Gem Flex counts and source access gaps recorded. Next seven remaining essentials. No SKU approved, spend, contact or store changes.
+
+2026-11-28: V12F saved; 41/41 discovery concept groups preliminarily audited, zero fully validated. Kikkerland dropship FAQ found, GB eligibility unknown. Next consolidate provisional shortlist and supplier verification matrix; no spend/contact/store changes.
