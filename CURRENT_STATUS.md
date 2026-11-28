@@ -78,3 +78,5 @@
 2026-11-28: V12B saved; six new partial audits, cumulative 17/41. Divoom official dropshipping programme found, new-store acceptance/GB terms unknown; RED5 review distribution, Gingko trade shipping, infinity and jukebox prices documented. Next remaining desk/lighting candidates and supplier inquiry preparation. No approved SKU, spend, contact or store change.
 
 2026-11-28: V12C saved; six new partial audits, cumulative 23/41. Fresh independent hobby lighting review, Nanoleaf promotional price, desk extension specs, cable clips, prism and sheet-lock evidence recorded. No SKU approved or spend/contact/store changes. Next remaining candidates and supplier enquiry drafts.
+
+2026-11-28: V12D saved; six new partial audits, cumulative 29/41. Book nook completed sale, garage cumulative sold snapshots, Flipo Flip historical crowdfunding and item/shop review distinction recorded. Next collector accessories/vinyl care and remaining essentials. No approved SKU, spend, contact or store change.
