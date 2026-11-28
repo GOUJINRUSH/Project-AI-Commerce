@@ -84,3 +84,5 @@
 2026-11-28: V12E saved; cumulative 34/41 partial audits. Specialist workstations/sorting deprioritized, universal rotating/modular displays and vinyl display accessories advanced as hypotheses. Conflicting Gem Flex counts and source access gaps recorded. Next seven remaining essentials. No SKU approved, spend, contact or store changes.
 
 2026-11-28: V12F saved; 41/41 discovery concept groups preliminarily audited, zero fully validated. Kikkerland dropship FAQ found, GB eligibility unknown. Next consolidate provisional shortlist and supplier verification matrix; no spend/contact/store changes.
+
+2026-11-28: V13 saved: all 41 groups assigned provisional merchandising roles; Divoom, Robotime, Kikkerland and UK fallback routes rechecked, Collective eligibility documented. Supplier question matrix ready; quotes and account eligibility unknown. Next owner-approved outreach and exact commercial comparisons. No spend/contact/store changes.
