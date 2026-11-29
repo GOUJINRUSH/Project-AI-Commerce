@@ -90,3 +90,5 @@
 2026-11-28: V14 saved three UNSENT supplier outreach drafts (Divoom, Robotime, Kikkerland) plus follow-up commercial gates. Sender/store details, supplier acceptance and quotes outstanding; no contacts, spend, agreements or store changes. Next owner review and outreach, then evidence-backed unit economics.
 
 2026-11-29: V14 supplier outreach deferred by owner; all three drafts remain saved in research/V14_SUPPLIER_OUTREACH_DRAFTS.md. Next proposed parallel work: brand identity/naming, storefront concept and architecture, no-cost prototype, financial/legal preparation and organic marketing planning. No supplier contact or spend; no final SKU or launch approval.
+
+2026-11-29: B01 brand discovery saved; D01 retained, naming options and public overlap flags recorded. No name chosen or clearance/domain availability verified. Next owner naming feedback, then detailed checks and logo exploration. V14 remains deferred; no spending or live changes.
