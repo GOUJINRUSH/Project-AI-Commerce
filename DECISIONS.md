@@ -54,3 +54,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-11-30 — Owner correction (supersedes earlier tagline approval wording): Oddstation is the approved working name, but 'Beyond the ordinary.' was never approved by the owner. No tagline selected. Remove tagline from future logo concepts unless separately approved; preserve existing renders as exploratory drafts only. V2 lettering/orbit direction remains approved, final logo pending.
 
 2026-11-30: Owner selected tagline 'A little odd. A lot to love.' for Oddstation, replacing the previously unapproved tagline. Standard spelling and punctuation retained from the offered option. Working creative identity approved; legal clearance and final logo remain outstanding.
+
+2026-11-30: Owner revised tagline choice to 'Things you never knew you wanted.' Supersedes 'A little odd. A lot to love.' and all previous tagline proposals. Use in next logo concepts; final artwork and legal clearance remain pending.
