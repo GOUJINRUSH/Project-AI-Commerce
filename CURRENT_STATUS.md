@@ -94,3 +94,5 @@
 2026-11-29: B01 brand discovery saved; D01 retained, naming options and public overlap flags recorded. No name chosen or clearance/domain availability verified. Next owner naming feedback, then detailed checks and logo exploration. V14 remains deferred; no spending or live changes.
 
 2026-11-30: Owner selected Oddstation — Beyond the ordinary. as working brand identity. Availability and trademark clearance outstanding. Next B03 logo/wordmark and visual system exploration, then isolated storefront concept. Supplier outreach remains deferred. No spending or live store changes.
+
+2026-11-30: Owner clarified that 'Beyond the ordinary.' is not approved. Oddstation working name unchanged; tagline undecided. Future logo concepts should omit taglines pending separate approval.
