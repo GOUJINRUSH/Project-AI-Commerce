@@ -96,3 +96,5 @@
 2026-11-30: Owner selected Oddstation — Beyond the ordinary. as working brand identity. Availability and trademark clearance outstanding. Next B03 logo/wordmark and visual system exploration, then isolated storefront concept. Supplier outreach remains deferred. No spending or live store changes.
 
 2026-11-30: Owner clarified that 'Beyond the ordinary.' is not approved. Oddstation working name unchanged; tagline undecided. Future logo concepts should omit taglines pending separate approval.
+
+2026-11-30: Oddstation tagline selected: 'A little odd. A lot to love.' Next logo iteration may use this tagline; final artwork and brand clearance remain pending.
