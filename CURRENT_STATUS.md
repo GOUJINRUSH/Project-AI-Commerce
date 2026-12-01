@@ -100,3 +100,5 @@
 2026-11-30: Oddstation tagline selected: 'A little odd. A lot to love.' Next logo iteration may use this tagline; final artwork and brand clearance remain pending.
 
 2026-11-30: Owner revised tagline choice to 'Things you never knew you wanted.' Supersedes 'A little odd. A lot to love.' and all previous tagline proposals. Use in next logo concepts; final artwork and legal clearance remain pending.
+
+2026-12-01: Hybrid C storefront concept and Beach art direction D02 approved and documented. Next discuss camera/composition, ocean material, motion and objects before implementation; then Cosmos. Logo development is separate. No prototype, live store changes, supplier outreach or spending from this update; commercial validation and brand clearance outstanding.
