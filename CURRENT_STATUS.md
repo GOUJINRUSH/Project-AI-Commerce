@@ -102,3 +102,5 @@
 2026-11-30: Owner revised tagline choice to 'Things you never knew you wanted.' Supersedes 'A little odd. A lot to love.' and all previous tagline proposals. Use in next logo concepts; final artwork and legal clearance remain pending.
 
 2026-12-01: Hybrid C storefront concept and Beach art direction D02 approved and documented. Next discuss camera/composition, ocean material, motion and objects before implementation; then Cosmos. Logo development is separate. No prototype, live store changes, supplier outreach or spending from this update; commercial validation and brand clearance outstanding.
+
+2026-12-03: Beach creative decisions complete at concept level and D02 corrected to blue/pearl ocean; camera, water, sky, object mix/density and movement recorded. Next discuss Cosmos visual direction before building either environment. Exact visual parameters, technical method and performance remain untested. No code, live store, logo or supplier changes; no spend.
