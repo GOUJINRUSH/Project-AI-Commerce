@@ -106,3 +106,5 @@
 2026-12-03: Beach creative decisions complete at concept level and D02 corrected to blue/pearl ocean; camera, water, sky, object mix/density and movement recorded. Next discuss Cosmos visual direction before building either environment. Exact visual parameters, technical method and performance remain untested. No code, live store, logo or supplier changes; no spend.
 
 2026-12-20: Cosmos conceptual direction complete, recorded in research/D03_ODDSTATION_COSMOS_ART_DIRECTION.md. Next: signature world transition and storefront interface; authoritative shared art research review remains open (HQ snapshot search insufficient). No implementation, store changes or spending.
+
+2026-12-21: R03A customer motivation framework recorded (24 adapted source themes plus owner's “Sell scrollers the obvious” principle) and linked from R03; proposed Instant Desire Test and Beach/Cosmos applications documented. No empirical validation, score changes, final SKU decisions, spending, outreach, store changes or changes to visual direction. Next when requested: evidence-led shortlist motivation matrix and prelaunch creative-test planning alongside existing work.
