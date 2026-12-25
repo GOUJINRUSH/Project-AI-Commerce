@@ -120,3 +120,5 @@
 2026-12-25: T02A immersive reference survey saved. T02B pinned source inspection and runtime benchmarking remain pending; no architecture selection.
 
 2026-12-25: Owner adds skincare and haircare to product discovery, preferred Beach thematic fit. See research/V15_BEAUTY_HAIRCARE_DISCOVERY.md. No SKU approval; safety and commercial validation pending. T02B technical research remains next.
+
+2026-12-25: T02B partial direct source inspection saved with exact blob hashes. Deeper immersive lifecycle, commit pins, Hydrogen handlers and runtime tests outstanding. No architecture selection.
