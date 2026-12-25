@@ -72,3 +72,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-12-25: Approved transition D (strong A), navigation A+B+C (primary A), storefront D (A functional foundation). See research/D04_ODDSTATION_TRANSITION_AND_STOREFRONT.md. Homepage composition next; authoritative shared art review and implementation remain open.
 
 2026-12-25: Homepage A+B+C (strong C) and product presentation D approved. See research/D05_ODDSTATION_HOMEPAGE_PRODUCT_PRESENTATION.md. Product demonstration strategy next; no implementation or spending.
+
+2026-12-25: Product demonstration hybrid and adaptive visual identity A+B with selective C approved. See research/D06_ODDSTATION_DEMONSTRATIONS_ADAPTIVE_IDENTITY.md. Signature interactions next; no implementation or spending.
