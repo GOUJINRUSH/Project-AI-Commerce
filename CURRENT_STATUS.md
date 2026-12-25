@@ -114,3 +114,5 @@
 2026-12-25: Homepage A+B+C (strong C) and product presentation D approved. See research/D05_ODDSTATION_HOMEPAGE_PRODUCT_PRESENTATION.md. Product demonstration strategy next; no implementation or spending.
 
 2026-12-25: Product demonstration hybrid and adaptive visual identity A+B with selective C approved. See research/D06_ODDSTATION_DEMONSTRATIONS_ADAPTIVE_IDENTITY.md. Signature interactions next; no implementation or spending.
+
+2026-12-25: Signature interactions approved in principle; owner requires deep technical research and save/readback each turn. T01 architecture feasibility recorded; Shopify theme/headless comparison pending, no platform selection or implementation.
