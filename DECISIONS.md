@@ -76,3 +76,5 @@ Owner direction: AI-assisted Shopify dropshipping; distinctive non-generic brand
 2026-12-25: Product demonstration hybrid and adaptive visual identity A+B with selective C approved. See research/D06_ODDSTATION_DEMONSTRATIONS_ADAPTIVE_IDENTITY.md. Signature interactions next; no implementation or spending.
 
 2026-12-25: Signature interactions approved in principle; owner requires deep technical research and save/readback each turn. T01 architecture feasibility recorded; Shopify theme/headless comparison pending, no platform selection or implementation.
+
+2026-12-25: Owner adds skincare and haircare to product discovery, preferred Beach thematic fit. See research/V15_BEAUTY_HAIRCARE_DISCOVERY.md. No SKU approval; safety and commercial validation pending. T02B technical research remains next.
