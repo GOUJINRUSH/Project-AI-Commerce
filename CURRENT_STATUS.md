@@ -108,3 +108,5 @@
 2026-12-20: Cosmos conceptual direction complete, recorded in research/D03_ODDSTATION_COSMOS_ART_DIRECTION.md. Next: signature world transition and storefront interface; authoritative shared art research review remains open (HQ snapshot search insufficient). No implementation, store changes or spending.
 
 2026-12-21: R03A customer motivation framework recorded (24 adapted source themes plus owner's “Sell scrollers the obvious” principle) and linked from R03; proposed Instant Desire Test and Beach/Cosmos applications documented. No empirical validation, score changes, final SKU decisions, spending, outreach, store changes or changes to visual direction. Next when requested: evidence-led shortlist motivation matrix and prelaunch creative-test planning alongside existing work.
+
+2026-12-25: Approved transition D (strong A), navigation A+B+C (primary A), storefront D (A functional foundation). See research/D04_ODDSTATION_TRANSITION_AND_STOREFRONT.md. Homepage composition next; authoritative shared art review and implementation remain open.
